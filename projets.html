@@ -25,20 +25,21 @@
       <section class="ligne">
         <div class="libelle">01</div>
         <div>
-          <h2>FaceDown — application Android de révision</h2>
-          <div class="outils">Java · Android Studio · XML</div>
+          <h2>Mino — agent IA pour le règlement d'études</h2>
+          <div class="outils">Python · RAG · Ollama · Streamlit · qwen3 · bge-m3</div>
           <p>
-            Un chronomètre de révision qui ne tourne que lorsque le téléphone est posé face
-            contre la table. Dès qu'on le reprend, la séance s'interrompt.
+            Un assistant qui répond aux questions sur un règlement d'études et le calendrier
+            académique, avec un LLM qui tourne en local.
           </p>
           <ul>
-            <li>Deux capteurs combinés : l'accéléromètre (téléphone à plat, écran vers le bas) et le capteur de proximité (écran contre une surface).</li>
-            <li>Détection en Java avec l'API SensorManager d'Android.</li>
-            <li>Le chronomètre ne tourne que si les deux conditions sont réunies, et reprend là où il s'était arrêté.</li>
-            <li>Chaque capteur ne prévient l'écran principal qu'en cas de changement d'état, et l'écoute s'arrête quand l'application passe en arrière-plan, pour économiser la batterie.</li>
-            <li>Design de l'interface en XML.</li>
+            <li>Agent IA avec appel d'outils (tool calling) : le LLM choisit les outils à utiliser selon la question, puis rédige sa réponse à partir de leurs résultats.</li>
+            <li>RAG sur le règlement : découpage du PDF article par article, embeddings avec bge-m3 et recherche sémantique par similarité cosinus, avec un seuil de pertinence pour écarter les questions hors sujet.</li>
+            <li>Calcul de la réussite à partir des crédits et des notes par une fonction Python, plutôt que par le LLM.</li>
+            <li>Dates clés de l'année académique fournies par un outil dédié, puisque le LLM ne connaît pas la date du jour.</li>
+            <li>Panneau « Sources » qui affiche, pour chaque réponse, les outils appelés et les articles utilisés.</li>
+            <li>Évaluation sur 10 questions-tests : le bon article figure à chaque fois dans les trois premiers résultats.</li>
           </ul>
-          <p><a href="https://github.com/William-Bassole/Facedown" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub</a></p>
+          <p><a href="https://github.com/JahidAbdel/mino" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub</a></p>
         </div>
       </section>
 
@@ -64,10 +65,6 @@
             <li>Vérification de chaque citation dans le code : un segment sans source fiable est classé « insufficient » au lieu d'être deviné.</li>
             <li>Protection de la démo publique par un cache, une limite par session et un plafond quotidien d'appels à l'API.</li>
           </ul>
-          <p class="discret">
-            Code écrit en grande partie avec un assistant de code IA. Idée, choix produit,
-            tests sur des cas réels, ajustements de l'agent, déploiement et vidéo réalisés en solo.
-          </p>
           <p>
             <a href="https://cargopulse.streamlit.app" target="_blank" rel="noopener noreferrer">Démo en ligne</a> ·
             <a href="https://github.com/William-Bassole/cargopulse" target="_blank" rel="noopener">Code sur GitHub</a> ·
@@ -79,6 +76,27 @@
       <!-- Projet 3 -->
       <section class="ligne">
         <div class="libelle">03</div>
+        <div>
+          <h2>FaceDown — application Android de révision</h2>
+          <div class="outils">Java · Android Studio · XML</div>
+          <p>
+            Un chronomètre de révision qui ne tourne que lorsque le téléphone est posé face
+            contre la table. Dès qu'on le reprend, la séance s'interrompt.
+          </p>
+          <ul>
+            <li>Deux capteurs combinés : l'accéléromètre (téléphone à plat, écran vers le bas) et le capteur de proximité (écran contre une surface).</li>
+            <li>Détection en Java avec l'API SensorManager d'Android.</li>
+            <li>Le chronomètre ne tourne que si les deux conditions sont réunies, et reprend là où il s'était arrêté.</li>
+            <li>Chaque capteur ne prévient l'écran principal qu'en cas de changement d'état, et l'écoute s'arrête quand l'application passe en arrière-plan, pour économiser la batterie.</li>
+            <li>Design de l'interface en XML.</li>
+          </ul>
+          <p><a href="https://github.com/William-Bassole/Facedown" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub</a></p>
+        </div>
+      </section>
+
+      <!-- Projet 4 -->
+      <section class="ligne">
+        <div class="libelle">04</div>
         <div>
           <h2>Analyse de données de santé</h2>
           <div class="outils">Python · pandas</div>
@@ -96,9 +114,9 @@
         </div>
       </section>
 
-      <!-- Projet 4 -->
+      <!-- Projet 5 -->
       <section class="ligne">
-        <div class="libelle">04</div>
+        <div class="libelle">05</div>
         <div>
           <h2>MP GYM — base de données d'une salle de sport</h2>
           <div class="outils">SQL · PostgreSQL · UML</div>
@@ -116,9 +134,9 @@
         </div>
       </section>
 
-      <!-- Projet 5 -->
+      <!-- Projet 6 -->
       <section class="ligne">
-        <div class="libelle">05</div>
+        <div class="libelle">06</div>
         <div>
           <h2>Portfolio personnel</h2>
           <div class="outils">HTML · CSS</div>
